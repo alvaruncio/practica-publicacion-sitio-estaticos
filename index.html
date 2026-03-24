@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html class="light" lang="es">
+	<head>
+		<meta charset="utf-8" />
+		<meta content="width=device-width, initial-scale=1.0" name="viewport" />
+		<title>Snorlax: El Arte del Descanso | Documentación</title>
+		<link
+			href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&amp;family=Be+Vietnam+Pro:wght@400;500;600&amp;display=swap"
+			rel="stylesheet"
+		/>
+		<link
+			href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+			rel="stylesheet"
+		/>
+		<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+		<script id="tailwind-config">
+			tailwind.config = {
+				darkMode: "class",
+				theme: {
+					extend: {
+						colors: {
+							background: "#fff9ec",
+							primary: "#14383f",
+							secondary: "#645f46",
+							tertiary: "#462e2a",
+							"on-background": "#1f1c08",
+							"on-surface-variant": "#41484a",
+							"outline-variant": "#c1c8c9",
+							"surface-container": "#f7eece",
+						},
+						fontFamily: {
+							headline: ["Plus Jakarta Sans"],
+							body: ["Be Vietnam Pro"],
+						},
+						borderRadius: {
+							DEFAULT: "1rem",
+							lg: "2rem",
+							xl: "3rem",
+							full: "9999px",
+						},
+					},
+				},
+			};
+		</script>
+		<style>
+			.material-symbols-outlined {
+				font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+				vertical-align: middle;
+			}
+
+			body {
+				background-color: #fff9ec;
+				color: #1f1c08;
+				font-family: 'Be Vietnam Pro', sans-serif;
+				line-height: 1.6;
+			}
+		</style>
+	</head>
+
+	<body class="selection:bg-primary/20 selection:text-primary">
+		<header class="border-b border-outline-variant/30">
+			<nav class="max-w-4xl mx-auto px-6 py-4 flex justify-between items-center">
+				<div class="flex items-center gap-2">
+					<span class="material-symbols-outlined text-primary" data-icon="bedroom_parent"
+						>bedroom_parent</span
+					>
+					<span class="font-headline font-bold text-primary">Archivo Snorlax</span>
+				</div>
+
+				<div class="flex gap-6 text-sm font-medium">
+					<a class="text-primary hover:opacity-70" href="#">Inicio</a>
+					<a class="text-on-surface-variant hover:text-primary" href="#">Wiki</a>
+				</div>
+			</nav>
+		</header>
+
+		<div class="w-full bg-surface-container">
+			<img
+				alt="Snorlax en un entorno sereno"
+				class="w-full max-h-[600px] object-cover"
+				src="https://lh3.googleusercontent.com/aida-public/AB6AXuBT4u-WczEErAl6qibihSUp9A4-ks9WhZ_SmOLfklwnTsDlrWUpr5e8U6hb8bE0HmLlN_fVmaK9h3bjZHktKQpNbCj6YTxNp-TzJvKSuY8mQebTWh2Zmh7E3fif601eThiWD9voCP5yrPQ_0p62eMuNpcXfN43EiGbCsC9UHvRJhSj-Cy0tGrb0TcWp4OnP1pJ_q6LcXwTRoWnIgT8I69xDa4cdRymx2nDY9ivMFIiihQz1EtTQvlnLOVlqQsW5hGtfz6_Zm7dAJ_Q8"
+			/>
+		</div>
+
+		<main class="max-w-3xl mx-auto px-6 py-16">
+			<article class="prose prose-slate max-w-none">
+				<h1 class="text-primary font-headline text-4xl md:text-5xl font-extrabold mb-6 tracking-tight">
+					Snorlax: El Arte del Descanso
+				</h1>
+
+				<p class="text-xl text-on-surface-variant mb-12 leading-relaxed">
+					Snorlax no es solo un Pokémon; es una filosofía. Representa un monumento viviente al poder de la
+					recuperación y la alegría de una alimentación abundante. Su existencia se define por ciclos profundos
+					de sueño reparador.
+				</p>
+
+				<hr class="border-outline-variant/30 my-12" />
+
+				<section class="mb-16">
+					<h2 class="text-primary font-headline text-2xl font-bold mb-8">Estadísticas Base</h2>
+
+					<div class="space-y-6">
+						<div>
+							<div class="flex justify-between mb-2">
+								<span class="font-medium">Puntos de Salud (HP)</span>
+								<span class="font-bold">160</span>
+							</div>
+							<div class="h-2 w-full bg-surface-container rounded-full overflow-hidden">
+								<div class="h-full bg-primary rounded-full" style="width: 85%"></div>
+							</div>
+						</div>
+
+						<div>
+							<div class="flex justify-between mb-2">
+								<span class="font-medium">Ataque</span>
+								<span class="font-bold">110</span>
+							</div>
+							<div class="h-2 w-full bg-surface-container rounded-full overflow-hidden">
+								<div class="h-full bg-primary rounded-full" style="width: 60%"></div>
+							</div>
+						</div>
+
+						<div>
+							<div class="flex justify-between mb-2">
+								<span class="font-medium">Defensa Especial</span>
+								<span class="font-bold">110</span>
+							</div>
+							<div class="h-2 w-full bg-surface-container rounded-full overflow-hidden">
+								<div class="h-full bg-primary rounded-full" style="width: 65%"></div>
+							</div>
+						</div>
+
+						<div>
+							<div class="flex justify-between mb-2 opacity-50">
+								<span class="font-medium">Velocidad</span>
+								<span class="font-bold">30</span>
+							</div>
+							<div class="h-2 w-full bg-surface-container rounded-full overflow-hidden opacity-50">
+								<div class="h-full bg-primary rounded-full" style="width: 15%"></div>
+							</div>
+						</div>
+					</div>
+				</section>
+
+				<section>
+					<h2 class="text-primary font-headline text-2xl font-bold mb-6">Habilidades</h2>
+
+					<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+						<div class="p-4 border border-outline-variant/30 rounded-xl">
+							<h4 class="font-bold text-primary mb-1">Inmunidad</h4>
+							<p class="text-sm text-on-surface-variant">Evita que el Pokémon sea envenenado.</p>
+						</div>
+
+						<div class="p-4 border border-outline-variant/30 rounded-xl">
+							<h4 class="font-bold text-primary mb-1">Sebo</h4>
+							<p class="text-sm text-on-surface-variant">Reduce a la mitad el daño de ataques tipo Fuego e Hielo.</p>
+						</div>
+
+						<div class="p-4 border border-outline-variant/30 rounded-xl md:col-span-2">
+							<h4 class="font-bold text-primary mb-1">Gula (Oculta)</h4>
+							<p class="text-sm text-on-surface-variant">
+								Hace que el Pokémon use las bayas equipadas antes de lo habitual.
+							</p>
+						</div>
+					</div>
+				</section>
+			</article>
+		</main>
+
+		<footer class="border-t border-outline-variant/30 mt-20">
+			<div class="max-w-4xl mx-auto px-6 py-12 flex flex-col md:flex-row justify-between items-center gap-6">
+				<p class="text-sm text-on-surface-variant">© 2026 El Arte del Descanso.</p>
+
+				<div class="flex gap-6 text-xs font-bold uppercase tracking-wider text-primary/60">
+					<a class="hover:text-primary" href="#">Privacidad</a>
+					<a class="hover:text-primary" href="#">Términos</a>
+					<a class="hover:text-primary" href="#">Contacto</a>
+				</div>
+			</div>
+		</footer>
+	</body>
+</html>
